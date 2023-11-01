@@ -2,5 +2,4 @@ Welcome! This is where I'll be keeping all technical works produced during my ti
  
 
 Check the Pages Side Bar ------------------------->
-
-to see all the different categories 
+To see all the different categories 
